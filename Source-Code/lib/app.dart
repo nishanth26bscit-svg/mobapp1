@@ -5,6 +5,7 @@ import 'screens/childrens_safety_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/elderly_care_screen.dart';
 import 'screens/electrical_safety_screen.dart';
+import 'screens/medical_equipment_screen.dart';
 import 'screens/emergency_kit_screen.dart';
 import 'screens/first_aid_screen.dart';
 import 'screens/food_safety_screen.dart';
@@ -43,6 +44,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const ElectricalSafetyScreen(),
       const ChildrensSafetyScreen(),
       const ElderlyCareScreen(),
+      const MedicalEquipmentScreen(),
     ];
 
     return MaterialApp(
@@ -69,6 +71,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.electrical_services_outlined), selectedIcon: Icon(Icons.electrical_services), label: 'Electrical'),
             NavigationDestination(icon: Icon(Icons.child_care_outlined), selectedIcon: Icon(Icons.child_care), label: 'Kids'),
             NavigationDestination(icon: Icon(Icons.elderly_outlined), selectedIcon: Icon(Icons.elderly), label: 'Elderly'),
+            NavigationDestination(icon: Icon(Icons.monitor_heart_outlined), selectedIcon: Icon(Icons.monitor_heart), label: 'Medical'),
           ],
         ),
       ),
