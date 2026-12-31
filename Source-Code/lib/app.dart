@@ -18,6 +18,7 @@ import 'screens/food_safety_screen.dart';
 import 'screens/guide_screen.dart';
 import 'screens/history_screen.dart';
 import 'screens/power_outage_screen.dart';
+import 'screens/power_restoration_screen.dart';
 import 'screens/search_explorer_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -57,6 +58,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const NightSafetyScreen(),
       const WeatherPrepScreen(),
       const EmergencyContactsScreen(),
+      const PowerRestorationScreen(),
     ];
 
     return MaterialApp(
@@ -90,6 +92,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.nightlight_outlined), selectedIcon: Icon(Icons.nightlight_round), label: 'Night'),
             NavigationDestination(icon: Icon(Icons.thunderstorm_outlined), selectedIcon: Icon(Icons.thunderstorm), label: 'Weather'),
             NavigationDestination(icon: Icon(Icons.contacts_outlined), selectedIcon: Icon(Icons.contacts), label: 'Contacts'),
+            NavigationDestination(icon: Icon(Icons.restart_alt_outlined), selectedIcon: Icon(Icons.restart_alt), label: 'Restore'),
           ],
         ),
       ),
