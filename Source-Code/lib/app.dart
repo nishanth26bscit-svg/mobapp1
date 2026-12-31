@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'screens/backup_power_screen.dart';
 import 'screens/calculator_screen.dart';
 import 'screens/childrens_safety_screen.dart';
 import 'screens/dashboard_screen.dart';
@@ -47,6 +48,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const ElderlyCareScreen(),
       const MedicalEquipmentScreen(),
       const MobileChargingScreen(),
+      const BackupPowerScreen(),
     ];
 
     return MaterialApp(
@@ -75,6 +77,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.elderly_outlined), selectedIcon: Icon(Icons.elderly), label: 'Elderly'),
             NavigationDestination(icon: Icon(Icons.monitor_heart_outlined), selectedIcon: Icon(Icons.monitor_heart), label: 'Medical'),
             NavigationDestination(icon: Icon(Icons.battery_charging_full_outlined), selectedIcon: Icon(Icons.battery_charging_full), label: 'Charging'),
+            NavigationDestination(icon: Icon(Icons.power_outlined), selectedIcon: Icon(Icons.power), label: 'Backup'),
           ],
         ),
       ),
