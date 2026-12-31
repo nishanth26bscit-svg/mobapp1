@@ -14,6 +14,7 @@ import 'screens/my_checklist_screen.dart';
 import 'screens/night_safety_screen.dart';
 import 'screens/weather_prep_screen.dart';
 import 'screens/emergency_kit_screen.dart';
+import 'screens/faq_screen.dart';
 import 'screens/first_aid_screen.dart';
 import 'screens/food_safety_screen.dart';
 import 'screens/guide_screen.dart';
@@ -65,6 +66,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const MyChecklistScreen(),
       const SavedInfoScreen(),
       const SafetyQuizScreen(),
+      const FaqScreen(),
     ];
 
     return MaterialApp(
@@ -102,6 +104,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.checklist_outlined), selectedIcon: Icon(Icons.checklist), label: 'Checklist'),
             NavigationDestination(icon: Icon(Icons.bookmark_outline), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
             NavigationDestination(icon: Icon(Icons.quiz_outlined), selectedIcon: Icon(Icons.quiz), label: 'Quiz'),
+            NavigationDestination(icon: Icon(Icons.help_outline), selectedIcon: Icon(Icons.help), label: 'FAQ'),
           ],
         ),
       ),
