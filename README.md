@@ -1,40 +1,28 @@
-# <App Name>
+# PowerPlan
 
-> **Chest No:** `<Chest Number>`  
-> **Platform:** Android (Flutter)  
-> **Latest Release:** `v1.0.0` — `apk/<AppName>.apk`  
-> **Status:** `<Completed / Prototype / In Progress>`
+> **Domain:** Disaster Management  
+> **Topic:** Power Outage Preparation  
+> **Platform:** Android & Web (Flutter)  
+> **Latest Release:** `v1.0.0` — [GitHub Releases](https://github.com/nishanth26bscit-svg/mobapp1/releases)  
+> **Status:** Prototype / Active Development
 
 ---
 
 ## Description
 
-<!-- Write a clear, engaging 6–8 line description covering:
-  1. What the app is and the real-world problem it solves.
-  2. Who the target users are.
-  3. Core workflows (what a user can actually do end-to-end).
-  4. What makes the experience smooth, safe, or practical.
-  5. Whether it runs offline/locally or connects to a backend.
-  6. The overall design approach (e.g., accessible Material 3 UI). -->
+**PowerPlan** is a comprehensive, offline-first disaster management and power outage preparedness mobile application built with Flutter and Material 3. Designed for households, families, caregivers, and individuals living in areas prone to blackouts, severe storms, heatwaves, cold snaps, and cyclones, PowerPlan turns complex emergency readiness into clear, actionable steps before, during, and after a power outage.
 
-`<Line 1: Introduce the app and the problem it addresses.>`
-`<Line 2: Explain who the primary users are and how they benefit.>`
-`<Line 3: Describe the core end-to-end workflow.>`
-`<Line 4: Highlight key capabilities such as search, filtering, tracking, or alerts.>`
-`<Line 5: Explain data storage/persistence and offline support.>`
-`<Line 6: Mention the UI/UX design focus (accessibility, clarity, light/dark mode).>`
-`<Line 7: Note privacy, validation, or safety safeguards included.>`
-`<Line 8: Summarize the current scope (e.g., local demo vs. live multi-user backend).>`
+From the **PowerPlan Dashboard**, users can track their overall preparedness through a live **Readiness Ring**, check their 26-item **Emergency Kit**, manage personal checklists, and jump into any module using the **Hero Search Bar** and **Quick-Search Tags**. A full-text **Topic Explorer** indexes guides, kits, tasks, contacts, notes, records, and FAQs in one place so critical information is always seconds away—even without an internet connection.
+
+PowerPlan covers every stage of an outage: **Power Outage Info** (types, causes, and grid glossary), **Preparation Guide** (4-phase checkable timeline), **Food Safety** (4/24/48-hour rules, elapsed outage timer, and Keep vs. Discard table), **Water Preparation** (household storage calculator and purification/storage guides), **First Aid Guide**, **Electrical Safety** (Do/Don't rules, surge protection, downed lines, and generator safety), **Children's Safety**, **Elderly Care**, **Medical Equipment** readiness logs, **Mobile Charging** comparisons, **Backup Power** Wh/Watt runtime estimation, **During Power Outage** immediate response, **Night-Time Safety**, **Weather Preparation**, **Emergency Contacts** (with pin, copy, and `tel:` dial), **Power Restoration**, **My Checklist**, **Save Information** (bookmarks, custom notes, JSON backup), **My Record** journal, **Safety Quiz**, and a 16-Q&A **FAQ** accordion.
 
 ---
 
 ## Outcome
 
-<!-- Summarize the concrete results achieved by this application in 3–5 lines or bullets. -->
-
-- **User Impact:** `<How the app simplifies, speeds up, or improves the target task.>`
-- **Functional Deliverable:** `<Fully working Flutter prototype with X screens, local persistence, and release APK.>`
-- **Quality & Reliability:** `<Verified with flutter analyze, unit/widget tests, and device/emulator testing.>`
+- **User Impact:** Centralizes 25 preparedness, safety, and recovery modules into a single offline-ready app for households, children, elderly, and medical-device users.
+- **Functional Deliverable:** Flutter Material 3 application with interactive calculators, checkable timelines, full-text search, JSON export/import, and automated GitHub Actions APK builds.
+- **Quality & Reliability:** Modular `screens/` and `services/` architecture with automated CI/CD release publishing.
 
 ---
 
