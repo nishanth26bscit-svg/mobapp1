@@ -194,3 +194,7 @@ View the full history in [CHANGELOG.md](CHANGELOG.md).
 23. **Safety Quiz** — Interactive 15-question (or quick 5-question) quiz with instant explanations
 24. **Frequently Asked Questions** — Searchable, filterable FAQ accordion (16 Q&As)
 25. **Complete PowerPlan Dashboard** — Readiness ring, kit/checklist, saved notes, and records
+
+- **Domain:** Disaster Management
+- **Application Topic:** Power Outage Preparation
+- **Application Name:** PowerPlan
