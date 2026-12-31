@@ -169,9 +169,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
           ),
           const SizedBox(height: 22),
 
-          // Readiness snapshot
+          // Readiness snapshot with Readiness Ring
           Text(
-            'Readiness snapshot',
+            'PowerPlan Readiness',
             style: textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
           ),
           const SizedBox(height: 10),
@@ -185,37 +185,60 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text(
-                        'Site setup progress',
-                        style: textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700),
+                      SizedBox(
+                        width: 64,
+                        height: 64,
+                        child: Stack(
+                          fit: StackFit.expand,
+                          children: [
+                            CircularProgressIndicator(
+                              value: 0.78,
+                              strokeWidth: 7,
+                              backgroundColor: colors.outlineVariant,
+                            ),
+                            Center(
+                              child: Text(
+                                '78%',
+                                style: textTheme.titleSmall?.copyWith(
+                                  color: colors.primary,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
-                      Text(
-                        '75%',
-                        style: textTheme.titleSmall?.copyWith(
-                          color: colors.primary,
-                          fontWeight: FontWeight.w800,
+                      const SizedBox(width: 16),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'Overall Preparedness',
+                              style: textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              'Kit, checklists, saved notes & records on track',
+                              style: textTheme.bodySmall?.copyWith(color: colors.onSurfaceVariant),
+                            ),
+                          ],
                         ),
                       ),
                     ],
-                  ),
-                  const SizedBox(height: 8),
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(6),
-                    child: const LinearProgressIndicator(value: 0.75, minHeight: 8),
                   ),
                   const SizedBox(height: 14),
                   const Row(
                     children: [
                       Expanded(
-                        child: _SnapshotMetric(label: 'Roof Area', value: '120 m²'),
+                        child: _SnapshotMetric(label: 'Kit / Checklist', value: '26 items'),
                       ),
                       Expanded(
-                        child: _SnapshotMetric(label: 'Rainfall', value: '850 mm'),
+                        child: _SnapshotMetric(label: 'Saved Notes', value: '2 pinned'),
                       ),
                       Expanded(
-                        child: _SnapshotMetric(label: 'Tank Goal', value: '5,000 L'),
+                        child: _SnapshotMetric(label: 'Records', value: '4 logged'),
                       ),
                     ],
                   ),
