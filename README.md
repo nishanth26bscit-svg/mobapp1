@@ -198,3 +198,26 @@ View the full history in [CHANGELOG.md](CHANGELOG.md).
 - **Domain:** Disaster Management
 - **Application Topic:** Power Outage Preparation
 - **Application Name:** PowerPlan
+
+## Tech Stack & Architecture
+- **Framework:** Flutter (Material 3 UI)
+- **Language:** Dart
+- **Structure:**
+  - `Source-Code/lib/app.dart` — App shell and bottom navigation across all modules
+  - `Source-Code/lib/screens/` — Feature screens (Dashboard, Topic Explorer, Outages, Guide, Kit, Food, Water, First Aid, Electrical, Kids, Elderly, Medical, Charging, Backup, Response, Night, Weather, Contacts, Restore, Checklist, Saved, Record, Quiz, FAQ)
+  - `Source-Code/lib/services/` — Domain models, calculators, checklists, and search services
+- **CI/CD:** GitHub Actions (`.github/workflows/build-apk.yml`) automatically builds `app-release.apk` and publishes it to GitHub Releases.
+
+## Getting Started
+1. **Download Android APK:** Visit [GitHub Releases](https://github.com/nishanth26bscit-svg/mobapp1/releases) and download `app-release.apk`.
+2. **Run Locally (Flutter SDK required):**
+   ```powershell
+   cd Source-Code
+   flutter pub get
+   flutter run
+   ```
+3. **Build Release APK Locally:**
+   ```powershell
+   cd Source-Code
+   flutter build apk --release
+   ```
