@@ -7,6 +7,7 @@ import 'screens/childrens_safety_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/elderly_care_screen.dart';
 import 'screens/electrical_safety_screen.dart';
+import 'screens/emergency_contacts_screen.dart';
 import 'screens/medical_equipment_screen.dart';
 import 'screens/mobile_charging_screen.dart';
 import 'screens/night_safety_screen.dart';
@@ -55,6 +56,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const DuringOutageScreen(),
       const NightSafetyScreen(),
       const WeatherPrepScreen(),
+      const EmergencyContactsScreen(),
     ];
 
     return MaterialApp(
@@ -87,6 +89,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.flash_off_outlined), selectedIcon: Icon(Icons.flash_off), label: 'Response'),
             NavigationDestination(icon: Icon(Icons.nightlight_outlined), selectedIcon: Icon(Icons.nightlight_round), label: 'Night'),
             NavigationDestination(icon: Icon(Icons.thunderstorm_outlined), selectedIcon: Icon(Icons.thunderstorm), label: 'Weather'),
+            NavigationDestination(icon: Icon(Icons.contacts_outlined), selectedIcon: Icon(Icons.contacts), label: 'Contacts'),
           ],
         ),
       ),
