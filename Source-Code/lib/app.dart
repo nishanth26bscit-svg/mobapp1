@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'screens/calculator_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/emergency_kit_screen.dart';
+import 'screens/first_aid_screen.dart';
 import 'screens/food_safety_screen.dart';
 import 'screens/guide_screen.dart';
 import 'screens/history_screen.dart';
@@ -35,6 +36,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const PowerOutageScreen(),
       const EmergencyKitScreen(),
       const FoodSafetyScreen(),
+      const FirstAidScreen(),
     ];
 
     return MaterialApp(
@@ -57,6 +59,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.bolt_outlined), selectedIcon: Icon(Icons.bolt), label: 'Outages'),
             NavigationDestination(icon: Icon(Icons.medical_services_outlined), selectedIcon: Icon(Icons.medical_services), label: 'Kit'),
             NavigationDestination(icon: Icon(Icons.restaurant_outlined), selectedIcon: Icon(Icons.restaurant), label: 'Food'),
+            NavigationDestination(icon: Icon(Icons.healing_outlined), selectedIcon: Icon(Icons.healing), label: 'First Aid'),
           ],
         ),
       ),
