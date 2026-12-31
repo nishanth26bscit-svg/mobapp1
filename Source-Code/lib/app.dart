@@ -20,6 +20,7 @@ import 'screens/guide_screen.dart';
 import 'screens/history_screen.dart';
 import 'screens/power_outage_screen.dart';
 import 'screens/power_restoration_screen.dart';
+import 'screens/saved_info_screen.dart';
 import 'screens/search_explorer_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -61,6 +62,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
       const EmergencyContactsScreen(),
       const PowerRestorationScreen(),
       const MyChecklistScreen(),
+      const SavedInfoScreen(),
     ];
 
     return MaterialApp(
@@ -96,6 +98,7 @@ class _RainWaterAppState extends State<RainWaterApp> {
             NavigationDestination(icon: Icon(Icons.contacts_outlined), selectedIcon: Icon(Icons.contacts), label: 'Contacts'),
             NavigationDestination(icon: Icon(Icons.restart_alt_outlined), selectedIcon: Icon(Icons.restart_alt), label: 'Restore'),
             NavigationDestination(icon: Icon(Icons.checklist_outlined), selectedIcon: Icon(Icons.checklist), label: 'Checklist'),
+            NavigationDestination(icon: Icon(Icons.bookmark_outline), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
           ],
         ),
       ),
